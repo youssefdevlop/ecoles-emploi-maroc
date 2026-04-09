@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Lycée Lyautey",
+    "image": "https://picsum.photos/seed/lycee-lyautey/800/600",
+    "description": "Institution historique d'excellence française, formant l'élite marocaine depuis des décennies avec un rayonnement culturel et académique exceptionnel à Casablanca.",
+    "city": "Casablanca"
+  },
+  {
+    "name": "Groupe Scolaire Anisse",
+    "image": "https://picsum.photos/seed/groupe-scolaire-anisse/800/600",
+    "description": "Établissement de référence à Casablanca, reconnu pour sa rigueur pédagogique et ses excellents résultats aux examens nationaux et internationaux.",
+    "city": "Casablanca"
+  },
+  {
+    "name": "École Al Jabr",
+    "image": "https://picsum.photos/seed/ecole-al-jabr/800/600",
+    "description": "École prestigieuse offrant un enseignement bilingue de haute qualité, favorisant l'épanouissement intellectuel et la réussite des élèves vers l'international.",
+    "city": "Casablanca"
+  },
+  {
+    "name": "Lycée Descartes",
+    "image": "https://picsum.photos/seed/lycee-descartes/800/600",
+    "description": "Pilier de l'enseignement français à Rabat, ce lycée est célèbre pour son excellence académique et son ouverture sur le monde.",
+    "city": "Rabat"
+  },
+  {
+    "name": "American Academy",
+    "image": "https://picsum.photos/seed/american-academy/800/600",
+    "description": "Offre un programme américain innovant, mettant l'accent sur la pensée critique, la créativité et la préparation aux universités mondiales.",
+    "city": "Casablanca"
+  },
+  {
+    "name": "Institution Tahar",
+    "image": "https://picsum.photos/seed/institution-tahar/800/600",
+    "description": "Établissement familial historique à Casablanca, apprécié pour son encadrement personnalisé et son engagement constant envers la réussite scolaire globale.",
+    "city": "Casablanca"
+  }
+]
